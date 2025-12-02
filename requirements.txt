@@ -1,0 +1,6 @@
+pandas
+geopandas
+leafmap
+flask
+shapely
+requests
